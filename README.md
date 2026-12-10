@@ -1,4 +1,4 @@
-# Barbrook-et-al.-2026-Soil-texture-organic-nitrogen-accessibility-and-in-situ-nitrogen...-
+# Barbrook-et-al. 2026
 This repository contains the data, R scripts, and JASP project files required to reproduce the analyses and figures presented in 'Soil texture, organic nitrogen accessibility and in-situ nitrogen supply best explain spinach nitrogen uptake'. 
 
 #R code
