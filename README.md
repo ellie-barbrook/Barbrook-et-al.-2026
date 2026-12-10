@@ -3,7 +3,7 @@ This repository contains the data, R scripts, and JASP project files required to
 
 #R code
 Simple linear regression was used to assess the relationship between each measure of soil nitrogen (N) availability and plant N uptake. 
-Simple linear regression analysis and Figure 2 was carried out in R version 4.5.0 (2025-04-11 ucrt), using RStudio 2026.10.0 Build 233. 
+Simple linear regression analysis and creation of Figure 2, S1 and S2 was carried out in R version 4.5.0 (2025-04-11 ucrt), using RStudio 2026.10.0 Build 233. 
 
 Using Libraries:
 library(readxl) version 1.4.5
@@ -13,7 +13,7 @@ library(scales) version 1.4.0
 library(grid) version 4.5.0
 
 All variables were log₁₀-transformed. 
-Confidence intervals and fitted lines were back-trasnformed for Figure 2.
+Confidence intervals and fitted lines were back-trasnformed for Figure 2, S1 and S2.
 key results from log10- transformed analysis were plotted on fitted line plots on original scale axis. 
 
 #JASP files
